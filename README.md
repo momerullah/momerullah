@@ -16,6 +16,10 @@ I'm AI-native. I build through agentic workflows: agents write and test the code
 
 Right now I'm building a full-stack product in stealth: payments, PDF generation, auth, CI/CD.
 
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=momerullah&theme=0)](https://git-wrapped.com/profiles/momerullah)
+
+
 ## Shipping log
 
 <div align="center">
@@ -41,7 +45,7 @@ Any stack. Working agent-first means the language and framework are the job's ch
 
 <div align="center">
 [![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=momerullah&theme=0)](https://git-wrapped.com/profiles/momerullah)
-**Agentic tooling**
+
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Codex](https://img.shields.io/badge/Codex-000000?style=flat-square)
