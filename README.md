@@ -40,7 +40,7 @@ Right now I'm building a full-stack product in stealth: payments, PDF generation
 Any stack. Working agent-first means the language and framework are the job's choice, not mine.
 
 <div align="center">
-
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=momerullah&theme=0)](https://git-wrapped.com/profiles/momerullah)
 **Agentic tooling**
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
